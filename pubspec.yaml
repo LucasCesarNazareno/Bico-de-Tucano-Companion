@@ -13,7 +13,7 @@ dependencies:
 
   cupertino_icons: ^1.0.8
   video_player: ^2.14.1
-
+  youtube_player_iframe: ^6.0.4
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -29,12 +29,8 @@ flutter:
     - assets/fases.json
     - assets/receitas.json
     - assets/mecanicas.json
+    - assets/equipe.json
     - img/LogoBicoTucano.jpg
-    - img/Athenovie.png
-    - img/FasesReceitas.png
-    - img/Jogo.png
-    - img/Mecânicas.png
-    - img/Personagens.png
     - img/Lucas.png
     - img/Tito.png
     - img/Hassan.png
@@ -55,14 +51,8 @@ flutter:
     - img/marrocos.png
     - img/canada.png
     - img/peru.png
-    - img/ceviche.png
     - img/nanaimo.png
-    - img/pizza.png
     - img/chana.png
-    - img/logoJogo.png
-    - img/logoAthenovie.png
-    - img/receitaMarrocos.png
-    - img/receitaBrasil.png
     - img/zaalouk.jpeg
     - img/pizzaV.jpeg
     - img/mecanica1.jpeg
@@ -81,3 +71,9 @@ flutter:
     - img/ModeloMarrocos.png
     - img/ModeloPeru.png
     - img/ModeloItalia.png
+    - img/Equipe.png
+    - img/EquipeLucas.png
+    - img/EquipeKaua.png
+    - img/EquipeBruna.png
+    - img/EquipeMaria.png
+    - img/EquipeGuilherme.png

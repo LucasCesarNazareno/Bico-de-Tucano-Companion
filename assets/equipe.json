@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Lucas Cesar Nazareno",
+    "imagem": "img/EquipeLucas.png",
+    "funcao": "Desenvolvedor Mobile",
+    "descricao": "Ficou responsável pelo desenvolvimento do aplicativo mobile do jogo, criando suas telas, funcionalidades e sistemas de navegação. Também desenvolveu as cutscenes, as músicas, o menu e alguns elementos da interface do jogo."
+  },
+  {
+    "nome": "Kaua Costa de Oliveira",
+    "imagem": "img/EquipeKaua.png",
+    "funcao": "Game Developer",
+    "descricao": "Ficou responsável pela maior parte da programação do jogo, desenvolvendo as mecânicas de exploração, interação e culinária, além dos sistemas de diálogos e do diário. Também trabalhou na montagem dos cenários e na integração dos elementos do jogo na Unity."
+  },
+  {
+    "nome": "Bruna Rosa Bueno",
+    "imagem": "img/EquipeBruna.png",
+    "funcao": "Game Designer",
+    "descricao": "Como líder da equipe, ficou responsável pela organização do projeto e pela distribuição das tarefas. Desenvolveu a história, o roteiro e os diálogos do jogo, além de planejar as fases e as mecânicas. Também trabalhou na documentação do projeto e no conteúdo do aplicativo mobile."
+  },
+  {
+    "nome": "Maria Eduarda Rodrigues Fernandes",
+    "imagem": "img/EquipeMaria.png",
+    "funcao": "Game Artist",
+    "descricao": "Ficou responsável pela parte artística do projeto, criando os desenhos dos personagens, os conceitos dos cenários e de outros elementos do jogo, como o diário de Tito. Também trabalhou na criação das logos e dos mascotes."
+  },
+  {
+    "nome": "Guilherme dos Santos Pereira",
+    "imagem": "img/EquipeGuilherme.png",
+    "funcao": "3D Artist",
+    "descricao": "Ficou responsável pela modelagem 3D dos personagens, alimentos, objetos e diversos elementos dos cenários do jogo. Usou o Blender para transformar os desenhos e conceitos nos modelos 3d, trabalhando também na pintura dos modelos e nas animações dos personagens."
+  }
+]
