@@ -22,7 +22,7 @@ class _JogoPageState extends State<JogoPage> {
     super.initState();
 
     controladorTrailer = YoutubePlayerController.fromVideoId(
-      videoId: 'A7K8IR3YC7A',
+      videoId: 'O_pf1TMAU_A',
       autoPlay: false,
       params: const YoutubePlayerParams(
         mute: false,
